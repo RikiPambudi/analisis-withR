@@ -1,0 +1,12 @@
+name: uas_no_tiga
+title: uas_no_tiga
+username: rikisetiyopambudi
+account: rikisetiyopambudi
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16390708
+bundleId: 11416340
+url: https://rikisetiyopambudi.shinyapps.io/uas_no_tiga/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
